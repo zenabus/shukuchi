@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Shukuchi",
+    "slug": "shukuchi",
+    "version": "1.0.0",
+    "icon": "./weaver_shukuchi.png",
+    "orientation": "portrait",
+    "scheme": "shukuchi",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shukuchi.app"
+    },
+    "android": {
+      "package": "com.shukuchi.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./weaver_shukuchi.png",
+        "backgroundColor": "#07131A"
+      },
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "SCHEDULE_EXACT_ALARM",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#22D3EE"
+        }
+      ],
+      "expo-status-bar",
+      "@react-native-community/datetimepicker"
+    ],
+    "web": {
+      "favicon": "./weaver_shukuchi.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
